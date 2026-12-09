@@ -1,14 +1,13 @@
 bool isPalindrome(int x) {
-    if (x < 0) return false;  // Negative numbers are not palindromes
-
-    int num = x;
-    long reverse = 0;
-
-    while (num > 0) {
-        int digit = num % 10;
-        reverse = reverse * 10 + digit;
-        num = num / 10;
+    int dup = x;
+    long int revNum = 0;
+    while(x>0){
+        int id = x % 10;
+        revNum = (revNum * 10) + id;
+        x = x/10;
     }
-
-    return (x == reverse);
+    if(revNum == dup)
+        return true;
+    else
+        return false;
 }
